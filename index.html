@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Duetto Hub</title>
+  <meta name="description" content="Duetto Lanchonete em Bom Despacho/MG. Cardápio, iFood, WhatsApp, localização e avaliação." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <div class="brand-mark">D</div>
+      <p class="eyebrow">Bom Despacho • MG</p>
+      <h1>Duetto</h1>
+      <p class="subtitle">Café • Salgados • Crepiocas • Sucos Naturais</p>
+    </section>
+
+    <section class="actions">
+      <button class="primary-action" onclick="showMenu()">
+        <span>🍽️</span>
+        Ver Cardápio
+      </button>
+
+      <a class="action-card" href="https://www.ifood.com.br/delivery/bom-despacho-mg/duetto-lanchonete-centro" target="_blank" rel="noopener">
+        <span>🛵</span>
+        <div>
+          <strong>Pedir pelo iFood</strong>
+          <small>Abra a loja da Duetto</small>
+        </div>
+      </a>
+
+      <a class="action-card" href="https://wa.me/5537991301591" target="_blank" rel="noopener">
+        <span>💬</span>
+        <div>
+          <strong>Pedir pelo WhatsApp</strong>
+          <small>Fale direto com a Duetto</small>
+        </div>
+      </a>
+
+      <a class="action-card" href="https://maps.app.goo.gl/3Q5mLStzhcAnwejf8?g_st=ic" target="_blank" rel="noopener">
+        <span>📍</span>
+        <div>
+          <strong>Como chegar</strong>
+          <small>Ver localização no Maps</small>
+        </div>
+      </a>
+
+      <a class="action-card" href="https://maps.app.goo.gl/3Q5mLStzhcAnwejf8?g_st=ic" target="_blank" rel="noopener">
+        <span>⭐</span>
+        <div>
+          <strong>Avaliar no Google</strong>
+          <small>Conte como foi sua experiência</small>
+        </div>
+      </a>
+
+      <a class="action-card" href="https://www.instagram.com/duetto.bd/" target="_blank" rel="noopener">
+        <span>📷</span>
+        <div>
+          <strong>Instagram</strong>
+          <small>Acompanhe novidades e stories</small>
+        </div>
+      </a>
+    </section>
+
+    <section id="menu" class="menu hidden">
+      <div class="section-title">
+        <p>Cardápio</p>
+        <h2>Escolha uma categoria</h2>
+      </div>
+
+      <div class="category-list">
+        <button onclick="toggleCategory('crepiocas')">🥙 Crepiocas</button>
+        <button onclick="toggleCategory('salgados')">🥟 Salgados</button>
+        <button onclick="toggleCategory('sucos')">🥤 Sucos Naturais</button>
+        <button onclick="toggleCategory('whey')">💪 Whey Boost</button>
+        <button onclick="toggleCategory('cafes')">☕ Café</button>
+        <button onclick="toggleCategory('doces')">🍰 Doces</button>
+        <button onclick="toggleCategory('bebidas')">🥤 Bebidas</button>
+        <button onclick="toggleCategory('combos')">✨ Combos</button>
+      </div>
+
+      <div id="crepiocas" class="product-group hidden">
+        <h3>Crepiocas</h3>
+        <article class="product"><div><strong>Crepioca Frango & Queijo</strong><p>Descrição e preço a confirmar.</p></div><span>R$ --</span></article>
+        <article class="product"><div><strong>Crepioca Presunto & Queijo</strong><p>Descrição e preço a confirmar.</p></div><span>R$ --</span></article>
+      </div>
+
+      <div id="salgados" class="product-group hidden">
+        <h3>Salgados</h3>
+        <article class="product"><div><strong>Empadas</strong><p>Sabores a confirmar.</p></div><span>R$ --</span></article>
+        <article class="product"><div><strong>Hamburguete</strong><p>Descrição e preço a confirmar.</p></div><span>R$ --</span></article>
+        <article class="product"><div><strong>Esfirra de Carne</strong><p>Descrição e preço a confirmar.</p></div><span>R$ --</span></article>
+      </div>
+
+      <div id="sucos" class="product-group hidden">
+        <h3>Sucos Naturais</h3>
+        <article class="product"><div><strong>Suco Natural 300 ml</strong><p>Sabores a confirmar.</p></div><span>R$ --</span></article>
+        <article class="product"><div><strong>Suco Natural 500 ml</strong><p>Sabores a confirmar.</p></div><span>R$ --</span></article>
+      </div>
+
+      <div id="whey" class="product-group hidden">
+        <h3>Whey Boost</h3>
+        <article class="product"><div><strong>Vitamina Proteica 500 ml</strong><p>Sabores a confirmar.</p></div><span>R$ --</span></article>
+      </div>
+
+      <div id="cafes" class="product-group hidden">
+        <h3>Café</h3>
+        <article class="product"><div><strong>Café coado</strong><p>Descrição e preço a confirmar.</p></div><span>R$ --</span></article>
+      </div>
+
+      <div id="doces" class="product-group hidden">
+        <h3>Doces</h3>
+        <article class="product"><div><strong>Pão de mel</strong><p>Descrição e preço a confirmar.</p></div><span>R$ --</span></article>
+      </div>
+
+      <div id="bebidas" class="product-group hidden">
+        <h3>Bebidas</h3>
+        <article class="product"><div><strong>Refrigerantes, água e bebidas geladas</strong><p>Itens e preços a confirmar.</p></div><span>R$ --</span></article>
+      </div>
+
+      <div id="combos" class="product-group hidden">
+        <h3>Combos</h3>
+        <article class="product"><div><strong>Combos da Duetto</strong><p>Combos a confirmar.</p></div><span>R$ --</span></article>
+      </div>
+    </section>
+
+    <footer>
+      <p>Duetto Lanchonete</p>
+      <small>Centro • Bom Despacho/MG</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
